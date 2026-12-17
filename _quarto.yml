@@ -3,14 +3,16 @@ project:
   render:
     - index.qmd
     - presentation.qmd
+  resources:
+    - visuals/**
 
 website:
   title: "Renewable Energy Transition Across Countries"
   navbar:
     left:
-      - text: "Project overview"
+      - text: "Data story"
         href: index.qmd
-      - text: "Presentation"
+      - text: "Storyboard"
         href: presentation.qmd
 
 format:

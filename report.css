@@ -1,0 +1,118 @@
+:root {
+  --story-green: #123d39;
+  --story-accent: #1d7665;
+  --story-light: #edf5f1;
+  --story-ink: #24332f;
+}
+
+body {
+  color: var(--story-ink);
+  background: #fdfcf9;
+}
+.quarto-title-block .quarto-title-banner {
+  padding-top: 2.5rem;
+  padding-bottom: 2rem;
+}
+.quarto-title-block .title {
+  font-weight: 750;
+  letter-spacing: -0.035em;
+}
+.quarto-title-block .subtitle {
+  opacity: .95;
+}
+.article-lead {
+  font-size: clamp(1.25rem, 2.2vw, 1.65rem);
+  line-height: 1.5;
+  font-weight: 500;
+  color: var(--story-green);
+  border-left: 4px solid var(--story-accent);
+  padding: .3rem 0 .3rem 1.1rem;
+  margin: 1.75rem 0 1.5rem;
+}
+#quarto-document-content p {
+  line-height: 1.72;
+}
+#quarto-document-content h2 {
+  color: var(--story-green);
+  font-weight: 700;
+  letter-spacing: -.025em;
+  margin-top: 3.1rem;
+  padding-bottom: .45rem;
+  border-bottom: 2px solid #cde1d6;
+}
+#quarto-document-content h3 {
+  color: var(--story-green);
+  margin-top: 1.8rem;
+  font-weight: 650;
+}
+#quarto-document-content a:not(.report-button) {
+  color: #155e51;
+  text-decoration-color: #82a99c;
+  text-underline-offset: .15em;
+}
+#quarto-document-content figure {
+  margin: 1.4rem 0 1.8rem;
+}
+#quarto-document-content figure img {
+  max-width: 100%;
+  height: auto;
+  background: white;
+  border: 1px solid #dfe7df;
+  border-radius: .45rem;
+}
+figure figcaption, .figure-caption {
+  font-size: .88rem;
+  color: #4a5e55;
+  line-height: 1.5;
+  margin-top: .55rem;
+}
+.key-insight {
+  padding: 1.1rem 1.35rem;
+  margin: 1.5rem 0 2rem;
+  border-left: 4px solid var(--story-accent);
+  background: var(--story-light);
+  border-radius: 0 .45rem .45rem 0;
+  color: var(--story-green);
+  font-size: 1.075rem;
+}
+.key-insight p {
+  margin: 0;
+}
+.map-panel {
+  background: #edf4ef;
+  padding: clamp(.9rem, 2vw, 1.65rem);
+  border: 1px solid #cbdfd4;
+  border-radius: .65rem;
+  margin-bottom: 1.6rem;
+}
+.report-button {
+  display: inline-block;
+  background: var(--story-green);
+  color: white !important;
+  border: 1px solid var(--story-green);
+  border-radius: .4rem;
+  padding: .65rem 1rem;
+  font-weight: 650;
+  text-decoration: none !important;
+}
+.report-button:hover, .report-button:focus-visible {
+  background: #225d50;
+  outline: 2px solid #72b5a2;
+  outline-offset: 3px;
+}
+.table {
+  font-size: .93rem;
+}
+.table th {
+  color: var(--story-green);
+  background: var(--story-light);
+}
+.table td, .table th {
+  padding: .7rem;
+  vertical-align: top;
+}
+@media (max-width: 576px) {
+  .quarto-title-block .quarto-title-banner { padding-top: 1.5rem; padding-bottom: 1.25rem; }
+  #quarto-document-content h2 { margin-top: 2.1rem; }
+  .map-panel { padding: .7rem; }
+}

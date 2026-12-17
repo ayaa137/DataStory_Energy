@@ -1,46 +1,172 @@
 ---
-title: "Renewable Energy Transition Across Countries"
+title: "One transition, many pathways"
+subtitle: "What 25 years of renewable energy reveal across ten countries"
 author:
   - Aya Abdine
   - Meriam El Askri
   - Mcolisi Austine
   - Ghofran Mahmoud
-format: html
+description: "A data story about renewable adoption, electricity mixes, and the difference between shares and scale, 2000–2024."
+format:
+  html:
+    theme: cosmo
+    css: report.css
+    toc: true
+    toc-title: "In this story"
+    toc-depth: 2
+    number-sections: false
+    code-fold: false
+    code-tools: false
+    fig-align: center
+    title-block-banner: "#123d39"
+    title-block-banner-color: "#ffffff"
+lang: en
 ---
 
-**Keyword:** Green Energy
+::: {.article-lead}
+A country can generate nearly all of its electricity from renewable sources and still rely on non-renewable energy for much of its wider economy. Another can have a smaller renewable electricity share while producing far more renewable electricity. Which one is further along in the transition?
+:::
 
-**Status:** The analysis and nine visualizations are available for review.
+In 2024, Norway obtained 71.8% of its primary energy from renewables, while South Africa obtained just 3.6%. Denmark had made the largest gain in renewable primary-energy share since 2000, but China produced more renewable electricity than any of the other nine countries in our study. Each of these comparisons tells a different part of the same story.
 
-[Open the Milestone 4 presentation](presentation.qmd)
+The transition is not a single race with a single winner. We ask three questions: how does renewable adoption differ across ten deliberately selected countries; which renewable electricity sources do they rely on; and what patterns emerge when we compare their trajectories, economic contexts and system sizes?
 
-## Project topic
+## The first divide: how much energy is renewable?
 
-We compare renewable-energy adoption, renewable electricity sources, economic context, and changes since 2000 across contrasting national energy systems.
+Renewable energy is often discussed as though every country is moving toward the same destination at a comparable pace. The 2024 data reveal a much less uniform picture.
 
-**Selected countries:** Germany, Denmark, Norway, France, China, United States, India, Brazil, Japan, and South Africa.
+![Renewable share of primary energy, ranked across ten selected countries in 2024.](visuals/01_renewable_adoption_2024.png){#fig-adoption width="100%" fig-alt="Horizontal comparison of renewable primary-energy shares, with Norway highest at 71.8 percent and South Africa lowest at 3.6 percent."}
 
-## Data source
+Norway leads the selected countries, followed by Brazil (49.6%) and Denmark (41.7%). Germany has a renewable share of 24.0%, while China's is 17.5%. At the other end, the United States has about 12%, India 9.1%, and South Africa 3.6%.
 
-[Our World in Data Energy Dataset](https://github.com/owid/energy-data), prepared reproducibly from the saved source snapshot in `data/energy_source/`.
+Norway and South Africa are separated by about **68.3 percentage points**, calculated from the unrounded observations. This is a striking difference in adoption, not a ranking of overall environmental performance. The measure captures renewable primary energy consumption, rather than electricity alone or total carbon emissions.
 
-The working dataset covers 2000–2025. Renewable primary-energy shares are available through 2024, electricity indicators through 2025, and GDP through 2022. Missing values are preserved; the economic comparison uses the common year 2022. The requested source is now a legacy release and is no longer updated.
+::: {.key-insight}
+**The first lesson:** renewable adoption varies immensely, even within a group of only ten countries. But a single percentage cannot tell us how that energy system works.
+:::
 
-## Target audience
+## Different technologies, different pathways
 
-A general, non-expert audience interested in sustainability, renewable energy, and global development.
+To understand what lies behind the differences, we shift the focus from primary energy to electricity generation. Solar, wind and hydropower are measured here as percentages of **all electricity generated** in each country. The three sources do not include every form of renewable electricity.
 
-## Main insights
+![Hydropower, wind and solar shares of total electricity generation in 2024.](visuals/02_renewable_electricity_pathways_2024.png){#fig-pathways width="100%" fig-alt="Country electricity source shares show hydropower particularly prominent in Norway and Brazil, wind prominent in Denmark, and both wind and solar in Germany."}
 
-1. Renewable-energy adoption differs greatly across countries.
-2. Countries follow different renewable-energy pathways.
-3. Renewable primary-energy shares vary substantially across income levels.
-4. Countries have made very different gains in renewable-energy share since 2000.
+Norway's electricity system stands out: hydropower alone accounted for 88.8% of generation in 2024. Brazil, too, relied substantially on hydropower, at 55.4%. Denmark followed a different pathway, with wind alone contributing 58.2% of its electricity. Germany combined wind (28.5%) and solar (14.9%) with a smaller hydro share.
 
-## Main prioritized insight
+These contrasts suggest that renewable electricity systems need not converge on the same technology. The resources available to a country and its historical investment decisions can shape its opportunities, although our descriptive analysis does not measure those mechanisms directly.
 
-**There is no single path to renewable energy. Countries differ in how much renewable energy they use, which renewable sources they rely on, and how their renewable-energy shares have changed over time.**
+### Why does Brazil rely so heavily on hydropower?
 
-## Review materials
+Brazil is especially interesting when compared with other large countries. Its 2024 hydropower share of 55.4% substantially exceeded China's 13.4%, India's 7.7%, and the United States' 5.4%. This does not mean that Brazil generated the most hydroelectricity. Multiplying hydro shares by total generation gives an estimated 413 TWh for Brazil and 1,354 TWh for China: China's much larger electricity system changes the denominator.
 
-The four Python notebooks in `notebooks/` cover data preparation, main insights, figure generation, and the integrated visual story. The `visuals/` folder contains nine figures, including an animated 3D map of hydro, wind, and solar electricity shares from 2000 to 2024 and an animated comparison of GDP per capita and renewable primary-energy share. The Milestone 4 presentation records the earlier storyboard.
+There is also a historical and geographic context. The U.S. Energy Information Administration (2014) identifies the Amazon basin as a major area of Brazil's hydropower potential. The International Energy Agency (2025) describes Brazil's established hydro-dominated electricity system, including substantial reservoir storage built before 2000, and highlights its exposure to changing water availability. These sources help explain why country size or the presence of mountains alone is not enough to predict a high hydropower share. Our own data show the contrasting shares and their history; they do not establish how much each geographical or policy factor contributed.
+
+## A transition is a process, not a snapshot
+
+A country's 2024 position may reflect decades of established infrastructure, recent gains, or both. Looking back to 2000 changes the interpretation of renewable-energy leadership.
+
+::: {.column-page}
+![Annual renewable primary-energy shares from 2000 to 2024, with changes from the first to the last year.](visuals/04_transition_over_time.png){#fig-transition width="100%" fig-alt="Ten small-multiple country time series, showing the largest net percentage-point gains in Denmark and Germany and a high initial renewable share in Norway."}
+:::
+
+Denmark's renewable primary-energy share rose from 6.8% in 2000 to 41.7% in 2024, an increase of 35.0 percentage points using the original values. Germany rose from 2.7% to 24.0%, a gain of 21.2 points, and China gained 12.1 points. Norway, despite its leading share in 2024, had already reached 70.8% in 2000; its net gain was only about one point.
+
+The distinction matters: a country with a high starting share may have less room for further gains, while a country starting from a low base may achieve substantial progress without reaching the highest position. Net change also does not tell us that growth was continuous or that it accelerated every year.
+
+### The mix evolves as well
+
+::: {.column-page}
+![Hydropower, wind and solar shares of total electricity generation, 2000–2024. All panels use a common percentage scale.](visuals/07_source_mix_over_time.png){#fig-mix-time width="100%" fig-alt="Stacked area charts across ten countries: hydro dominates early in Norway and Brazil; wind expands in Denmark and Germany; solar becomes more prominent later in China and Japan."}
+:::
+
+Norway and Brazil were already hydro-heavy in 2000. Denmark and Germany instead experienced an expansion of wind generation, while solar became more visible later in China and Japan. Brazil's hydropower share declined from 87.2% in 2000 to 55.4% in 2024 as wind and solar became more prominent. The change in hydro share is not itself a measure of a decline in hydroelectric output.
+
+### Explore the changing map
+
+Our animated three-dimensional map brings these source-specific pathways together. Each country's stacked column represents hydropower, wind and solar as percentages of national electricity generation. The year slider and play control make it possible to move through all 25 annual observations from 2000 to 2024.
+
+::: {.column-page .map-panel}
+![Static 2024 view of the animated geographic 3D map.](visuals/05_3d_renewable_energy_map.png){#fig-map width="100%" fig-alt="World map with colored stacked columns for ten selected countries. Blue represents hydropower, green wind, and yellow solar; column height is the combined share of these sources in electricity generation."}
+
+[Explore the interactive 3D map](visuals/05_3d_renewable_energy_map.html){.report-button target="_blank" rel="noopener"}
+:::
+
+The colors identify technologies rather than relative country size. A taller column represents a larger combined share of the three sources, not more terawatt-hours or a country's total renewable primary-energy share. The map is designed for comparison, not for estimating precise values by eye: the detailed charts and hover labels provide those values. European columns are offset where necessary to reduce overlap.
+
+## Does economic wealth determine the transition?
+
+The next question is whether richer economies simply have higher renewable adoption. For this comparison, we use 2022, the latest year in our saved dataset for which both GDP and renewable primary-energy share are available across all ten countries.
+
+![GDP per capita compared with renewable primary-energy share in 2022. Bubble area represents population.](visuals/03_gdp_vs_renewables.png){#fig-income width="100%" fig-alt="Scatter plot with Norway high in both income and renewable share, Brazil high in share at lower income, and the United States high in income but lower in share."}
+
+Norway combines high income per person with a high renewable share. Yet Brazil obtained 47.7% of primary energy from renewables in 2022 at a GDP per capita of approximately 15,200 international dollars, compared with the United States' 10.9% at approximately 57,100 international dollars. These values are purchasing-power-adjusted and expressed in 2011 international dollars.
+
+The economic relationship is therefore not a simple rule. A broadly positive association is visible within this selected group, but countries with similar income levels can have very different renewable shares. Income alone is insufficient to explain the observed differences. Historical infrastructure, natural resources and policy are plausible contextual factors for further investigation, not causes established by the scatter plot.
+
+![The final frame of the animated income versus renewable primary-energy comparison, 2022.](visuals/08_income_vs_renewables_over_time.png){#fig-income-change width="100%" fig-alt="Bubble comparison of the ten economies in 2022; this is the still frame of an animated chart spanning six benchmark years."}
+
+[Explore the animated income comparison](visuals/08_income_vs_renewables_over_time.html){.report-button target="_blank" rel="noopener"}
+
+The animation revisits the same pair of measures in 2000, 2005, 2010, 2015, 2020 and 2022. Follow one country at a time to see how its position changes, rather than reading the chart as evidence that rising income necessarily causes higher renewable adoption.
+
+## Electricity is only part of the energy transition
+
+It is easy to confuse renewable electricity with renewable energy as a whole. Electricity generation describes how power is produced. Primary energy is a broader measure covering energy sources used across the economy, including energy for uses such as transport and heat as well as electricity.
+
+![Renewable electricity generation share compared with renewable primary-energy share, 2024.](visuals/06_electricity_vs_total_energy.png){#fig-gap width="100%" fig-alt="Dumbbell comparison of two renewable shares, showing the largest gap in Denmark, followed by Brazil and Germany."}
+
+Denmark demonstrates the distinction particularly clearly: renewables accounted for 89.2% of its electricity generation, but 41.7% of its primary energy in 2024. The difference was 47.5 percentage points. Brazil's gap was 37.7 points, and Germany's was 34.7 points.
+
+A high renewable electricity share is an important achievement, but it does not demonstrate that the wider national energy system has completed its transition. The two measures have different denominators, and their difference is a descriptive comparison rather than the percentage of non-electric energy that is renewable.
+
+## A small share can still mean a great deal of electricity
+
+The final comparison asks what changes when countries are considered in terms of actual electricity production rather than percentages. We estimate renewable electricity generation in terawatt-hours (TWh) by multiplying total electricity generation by the reported all-renewables electricity share, divided by 100.
+
+![Renewable electricity share and estimated renewable electricity generation in 2024. The volume axis is logarithmic.](visuals/09_share_vs_volume.png){#fig-volume width="100%" fig-alt="Scatter plot showing China with a lower renewable electricity share but much higher renewable electricity volume than Norway or Denmark."}
+
+China generated approximately 3,399 TWh of renewable electricity in 2024, representing 33.7% of its electricity. Norway's share was 98.6%, but its renewable electricity production was approximately 155 TWh. On these estimates, China produced about 22 times as much renewable electricity as Norway despite having a much lower renewable electricity share. Denmark, with a share of 89.2%, generated approximately 31 TWh.
+
+This comparison does not make one country universally more successful than another; it shows why the choice of metric matters. Shares measure how much of a country's own electricity system has shifted toward renewables. Volumes measure the amount produced. Both are relevant to understanding a transition that takes place across economies of very different sizes.
+
+::: {.key-insight}
+**The central insight:** there is no single path to renewable energy. The level, technology mix, starting point, and scale of each energy system change what renewable leadership means.
+:::
+
+## What we learn from the ten countries
+
+The most useful story is not simply which country has the highest percentage. Norway shows the importance of an already established hydropower system. Denmark illustrates major gains and a wind-oriented electricity mix. Brazil shows that a relatively high renewable share can coexist with a much lower income per person and a changing source mix. China illustrates the difference between renewable share and absolute generation.
+
+Taken together, the visuals show how different measurements produce complementary insights. A country can be a leader in renewable share, technological change, progress over time, or total production without leading on every measure. Looking at these dimensions together allows us to interpret the transition more carefully than any single ranking would.
+
+## Data and methods
+
+**Scope and audience.** This report is designed for general readers interested in energy and sustainable development. We selected Brazil, China, Denmark, France, Germany, India, Japan, Norway, South Africa and the United States to contrast energy mixes, economic contexts and system sizes. The selection is purposeful, not a statistically representative sample of the world.
+
+**Data.** The analysis uses the saved, checksum-verified legacy [Our World in Data Energy Dataset](https://github.com/owid/energy-data), retrieved in November 2026. Its filtered panel contains 260 unique country-year rows for 2000–2025. All ten countries have primary-energy observations through 2024 and GDP observations through 2022; electricity indicators extend through 2025. We retain missing observations without imputation and use the latest common year appropriate to each comparison. The legacy source is no longer updated and uses a different primary-energy methodology from its successor; we do not combine the two datasets.
+
+**Measures.**
+
+| Measure | Interpretation |
+|---|---|
+| Renewable primary-energy share (%) | Renewables as a percentage of primary energy consumption, using OWID's legacy substitution method. |
+| Renewable electricity share (%) | All renewable electricity generation divided by total domestic electricity generation. |
+| Hydro, wind and solar shares (%) | Electricity generated from each selected source divided by total domestic electricity generation; excludes other renewable sources. |
+| GDP per capita | Observed GDP divided by population, in purchasing-power-adjusted 2011 international dollars per person. |
+| Net share change (pp) | 2024 primary-energy renewable share minus its 2000 value. |
+| Estimated renewable generation (TWh) | Total electricity generation multiplied by the all-renewable electricity share and divided by 100. |
+
+**Reproducibility and limitations.** All data processing and visualizations were carried out in Python notebooks stored in the repository. The animated visualizations use Plotly; the map uses Natural Earth country boundaries. Values displayed in the text are rounded from the underlying data, and derived electricity volumes are estimates using published shares. Our observational analysis is descriptive: we cannot infer causal effects of GDP, geography or policy, nor do we assess the affordability, reliability, lifecycle impacts or total emissions of the energy systems. Renewables are not synonymous with all low-carbon energy; for example, nuclear electricity is excluded from renewable shares.
+
+## Sources and further reading
+
+- Our World in Data. [Energy Dataset (legacy release)](https://github.com/owid/energy-data) and [codebook](https://raw.githubusercontent.com/owid/energy-data/master/owid-energy-codebook.csv). Saved source used for all nine project visuals.
+- Natural Earth. [1:110m Admin 0 – Countries](https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/). Map geometry.
+- U.S. Energy Information Administration (2014). [Hydropower supplies more than three-quarters of Brazil's electric power](https://www.eia.gov/todayinenergy/detail.php?id=16731). Historical and geographic context; its historical percentages are not used in our 2024 figures.
+- International Energy Agency (2025). [Brazil 2025: Energy Policy Review](https://www.iea.org/files/278a4cdf-c8e0-40a3-a738-66604f878498/Brazil2025-EnergyPolicyReview.pdf), electricity chapter. Context for hydropower infrastructure, water availability and diversification.
+
+---
+
+**Visual Communication and Data Storytelling · Constructor University**
+
+[Project repository, data and Python notebooks](https://github.com/ayaa137/DataStory_Energy) · [Data preparation and definitions](https://github.com/ayaa137/DataStory_Energy/blob/main/ENERGY_DATA_NOTES.md)

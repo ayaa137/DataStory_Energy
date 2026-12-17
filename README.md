@@ -57,11 +57,17 @@ Open either interactive HTML file directly in a desktop browser. Both bundle Plo
 | [8 · Animated income comparison](visuals/08_income_vs_renewables_over_time.html) · [2022 PNG](visuals/08_income_vs_renewables_over_time.png) | GDP per capita and renewable primary-energy share in 2000, 2005, 2010, 2015, 2020, and 2022 |
 | [9 · Electricity share and volume](visuals/09_share_vs_volume.png) | Renewable electricity share and estimated generation in TWh, 2024 |
 
+## Final report
+
+The written data story is in `index.qmd` and uses `report.css`. With Quarto installed, run `quarto render` from the repository root and open `_site/index.html` in a desktop browser. The report includes all nine figures and links to the two interactive HTML visualizations.
+
+The [final presentation (PowerPoint)](Renewable_Energy_Final_Presentation.pptx) is the deck delivered in class. The [Milestone 4 storyboard](presentation.qmd) is also included.
+
 ## Repository guide
 
 - `notebooks/` contains the four notebooks, from data preparation through the integrated visual story.
 - `data/` contains the raw snapshot and codebook in `energy_source/`, the working panel, its coverage summary, and the map geometry.
 - `visuals/` contains the nine visualizations and the two interactive figures’ stills.
 - `prepare_energy_data.py` builds the working panel.
-- `index.qmd` and `presentation.qmd` contain the overview and Milestone 4 storyboard. With Quarto installed, run `quarto render` to build them into `_site/`. The storyboard’s conceptual diagram records the project at that milestone.
-- The root-level early chart and course template files are retained for reference.
+- `index.qmd` contains the final written data story; `report.css` styles it. `presentation.qmd` contains the Milestone 4 storyboard. With Quarto installed, run `quarto render` to build the website into `_site/`.
+- Keep the data, notebooks, final figures, and final presentation. Remove unused course template material only after checking that no report or presentation references it.
